@@ -1,0 +1,7 @@
+{
+  "name": "Plant Pal",
+  "description": "A minimal, friendly web app that helps users easily stay on top of their plant care with smart reminders and a simple dashboard. Includes a voice assistant powered by Gemini for real-time plant care advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
